@@ -57,7 +57,7 @@ const Template = (args, { argTypes }) => ({
         </template>
       </NsDataTable>
       <div style="margin-top: 2rem">
-        See <a href="https://vue.carbondesignsystem.com/vue2/?path=/story/components-cvdatatable--default" target="_blank">https://vue.carbondesignsystem.com/vue2/?path=/story/components-cvdatatable--default</a> for other examples
+        See <a href="https://nethserver.github.io/carbon-components-vue/?path=/story/components-cvdatatable--default" target="_blank">https://nethserver.github.io/carbon-components-vue/?path=/story/components-cvdatatable--default</a> for other examples
       </div>
     </cv-tile>`,
 });
